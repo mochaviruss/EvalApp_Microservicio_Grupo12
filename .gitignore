@@ -5,3 +5,4 @@ datos/
 .idea/
 *.iml
 local.properties
+neon.properties

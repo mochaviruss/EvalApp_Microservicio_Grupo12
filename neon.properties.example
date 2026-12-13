@@ -1,0 +1,3 @@
+spring.datasource.url=jdbc:postgresql://AQUI-VA-EL-HOST.neon.tech/neondb?sslmode=require
+spring.datasource.username=neondb_owner
+spring.datasource.password=AQUI-VA-LA-CLAVE
